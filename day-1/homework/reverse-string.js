@@ -21,6 +21,9 @@
 
 function reverseString(input) {
   // YOUR CODE HERE //
+  let inputArr = input.split("");
+  let revArr = inputArr.reverse();
+  return revArr.join("");
 }
 
 // DON'T REMOVE THIS CODE //////////////////////////////////////////////////////

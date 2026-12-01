@@ -18,6 +18,8 @@
 
 function print(value) {
   // YOUR CODE HERE //
+  return console.log(value);
+
 }
 
 // DON'T REMOVE THIS CODE //////////////////////////////////////////////////////

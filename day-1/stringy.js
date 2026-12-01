@@ -13,25 +13,48 @@
  * work?
  */
 
+/*
+I: a string
+O: the length of the string input
+C: n/a
+E:n/a
+*/
+
 function length(string) {
   // YOUR CODE HERE //
-  
+  return string.length;
 }
 
 /**
  * Given an input String, return a new String forced to lowercase.
  */
 
+/*
+I: a string
+O: the input string in lowercase 
+C: n/a
+E: n/a
+*/
+
 function toLowerCase(string) {
   // YOUR CODE HERE //
+  return string.toLowerCase();
 }
 
 /**
  * Given an input String, return a new String forced to uppercase.
  */
 
+/*
+I: a string
+O: the input string in upper case
+C: n/a
+E: n/a
+*/
+
 function toUpperCase(string) {
   // YOUR CODE HERE //
+  return string.toUpperCase();
 }
 
 /**
@@ -44,8 +67,20 @@ function toUpperCase(string) {
  * TIP: Solve this problem using a combination of split and join.
  *
  */
+
+/*
+I: a string with multiple words
+O: the input string putting a '-' between the words
+C: n/a
+E: n/a
+*/
+
 function toDashCase(string) {
   // YOUR CODE HERE //
+  let splitString = string.split(' ');
+  let joinString = splitString.join('-')
+  let lowerCaseString = joinString.toLowerCase();
+  return lowerCaseString;
 }
 
 /**
@@ -62,8 +97,20 @@ function toDashCase(string) {
  *
  */
 
+/*
+I: a string and a character
+O: boolean of if the character provided = the string's first character
+C:
+E:
+*/
+
 function beginsWith(string, char) {
   // YOUR CODE HERE //
+  if(string.charAt(0).toLowerCase() === char.toLowerCase()){
+    return true;
+  }else{
+    return false;
+  }
 }
 
 /**
@@ -78,17 +125,42 @@ function beginsWith(string, char) {
  * TIP: How can you use Array access to your advantage here? How can you
  *      ensure uppercase and lowercase can be compared equally?
  */
+
+/*
+I: a string and a character
+O: boolean for if the charcter = the ending character of the string
+C:
+E:
+*/
+
+
 function endsWith(string, char) {
   // YOUR CODE HERE //
+  if(string.charAt(string.length - 1).toLowerCase() === char.toLowerCase()){
+    return true;
+  }else{
+    return false;
+  }
 }
+
 
 /**
  * Given two input Strings, return the Strings concatenated into one.
  *
  * TIP: What's the operator to concatenate two Strings?
  */
+
+/*
+I: 2 strings
+O: the 2 strings concat together
+C:
+E:
+*/
+
 function concat(stringOne, stringTwo) {
   // YOUR CODE HERE //
+
+  return stringOne.concat(stringTwo);
 }
 
 /**
@@ -101,9 +173,19 @@ function concat(stringOne, stringTwo) {
  * TIP: This Function pulls out all the arguments passed to it and stores them
  *      in an Array called args.
  */
+
+/*
+I: any number of strings
+O: all strings joined together
+C:
+E:
+*/
+
 function join(stringOne, stringTwo) {
   // YOUR CODE HERE //
   var args = Array.from(arguments);
+
+  return args.join("");
 }
 
 /**
@@ -115,8 +197,24 @@ function join(stringOne, stringTwo) {
  *
  * TIP: What property of the String do we need to compare?
  */
+
+/*
+I: 2 strings
+O: whichever string is longest
+C:
+E:
+*/
+
 function longest(stringOne, stringTwo) {
   // YOUR CODE HERE //
+  let firstLength = stringOne.length;
+  let secondLength = stringTwo.length;
+  
+  if(firstLength > secondLength){
+    return stringOne;
+  }else{
+    return stringTwo;
+  }
 }
 
 /**
@@ -126,8 +224,17 @@ function longest(stringOne, stringTwo) {
  *
  * TIP: How can we compare Strings? Is 'a' greater than or less than 'b'?
  */
+
+/*
+I: 2 strings
+O: return '1' if string 1 is earlier in the alphabet, '-1' if string 2 is earlier, or '0' if theyre equal
+C:
+E:
+*/
+
 function sortAscending(stringOne, stringTwo) {
   // YOUR CODE HERE //
+  return stringTwo.localeCompare(stringOne);
 }
 
 /**
@@ -137,8 +244,17 @@ function sortAscending(stringOne, stringTwo) {
  *
  * TIP: How can we compare Strings? Is 'a' greater than or less than 'b'?
  */
+
+/*
+I: 2 strings
+O: reverse of above code, but same idea
+C:
+E:
+*/
+
 function sortDescending(stringOne, stringTwo) {
   // YOUR CODE HERE //
+  return stringOne.localeCompare(stringTwo);
 }
 
 // DON'T REMOVE THIS CODE //////////////////////////////////////////////////////
